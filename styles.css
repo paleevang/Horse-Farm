@@ -1,0 +1,406 @@
+:root{
+    --dk-blue: #011526;
+    --yellow-brown: #F2B872;
+    --musturd: #A65F21;
+    --tan: #D9A87E;
+    --brown: #593825;
+
+    --light-blue: #C8DADF;
+    --white: #F2F2F2;
+    --neut-brown: #A6998F;
+    --cool-tan: #BFB8B4;
+    --med-blue: #425170;
+    /* fonts */
+    --heading: 'Abril Fatface', Arial, Georgia;
+    --body-font: 'Montserrat', EB Garamond, Sans-serif;
+}
+/* Resetting margin and padding for all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Ensures padding and border are included in the element's total width and height */
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+}
+/* BODY */
+body{
+    font-family: var(--body-font);
+    font-size: 16px;
+    width: 100%;
+}
+p{
+    font-family: Sans-serif;
+    font-size: 17px;
+}
+/* HEADER*/
+header{
+    display: flex; /* Aligns items in the header in a row */
+    justify-content: space-between; /* Spaces out h1 and nav evenly */
+    align-items: flex-end; /* Centers items vertically within the header */
+    background-color: black;
+    width: 100%;
+    padding: 40px 80px;
+    border-bottom: 10px solid var(--musturd);
+}
+h1{
+    font-family: var(--heading);
+    font-size: 45px;
+    word-spacing: 5px;
+    letter-spacing: 1px;
+}
+header h1 a{
+    color: var(--musturd);
+}
+header a{
+    text-decoration: none;
+}
+/* NAVIGATION */
+nav ul{
+    font-family: var(--heading);
+    font-size: 18px;
+    list-style-type: none;
+    display: flex;
+    gap: 65px;
+}
+nav ul li{
+    display: flex;
+    padding: 15px 40px;
+    background-color: var(--brown);
+    border: 3px solid var(--yellow-brown);
+    border-radius: 50px;
+}
+nav ul li a{
+    color: var(--white);
+}
+nav ul li a:hover{
+    color: var(--yellow-brown);
+    text-decoration: underline;
+}
+/* HOME MAIN */
+.intro{
+    text-align: center;
+    color: #593825;
+    padding: 140px;
+    padding-top: 90px;
+}
+.intro h2{
+    font-size: 30px;
+    letter-spacing: 1.5px;
+    word-spacing: 3px;
+    padding-bottom: 40px;
+}
+.intro p{
+    line-height: 2.5;
+}
+#parallax-effect{
+    text-align: center;
+    color: white;
+    background-image: url(images/friesian.jpg);
+    height: 600px; /* Adjust height as needed */
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#parallax-effect h3{
+    font-size: 30px;
+    letter-spacing: 1.5px;
+    word-spacing: 3px;
+    padding-top: 180px;
+}
+#parallax-effect p{
+    line-height: 2.5;
+    padding: 50px 250px;
+    padding-bottom: 70px;
+}
+#parallax-effect a{
+    background-color: black;
+    color: var(--yellow-brown);
+    border: 4px solid var(--musturd);
+    text-decoration: none;
+    font-family: var(--heading);
+    letter-spacing: 1.5px;
+    word-spacing: 1.5px;
+    padding: 15px 40px;
+}
+#parallax-effect a:hover{
+    text-decoration: underline;
+    color: var(--musturd);
+}
+/* Testimonials */
+#testimonials h2 {
+    font-size: 35px;
+    text-align: center;
+    padding-top: 50px;
+}
+.testimonials-grid {
+    display: grid;
+    justify-content: space-around;
+    grid-template-columns: auto auto auto;
+    text-align: center;
+    gap: 40px;
+    padding: 50px 50px 100px 50px;
+}
+.test img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    padding: 30px;
+    margin: 20px;
+}
+/* MEDIA-ICONS */
+.media-icons {
+    display: flex;
+    margin-bottom: 50px;
+    gap: 10px;
+}
+.media-icons a {
+    display: flex;
+    justify-content: center; /* centers the icon horizontally*/
+    align-items: center; /* centers the icon vertically */
+    font-size: 24px; /* size of the icon */
+    text-decoration: none;
+    color: var(--musturd);
+    transition: color 0.3s;
+    background-color: black;
+    width: 40px; /* Fixed width for each icon */
+    height: 40px; /* Fixed height for each icon */
+    border-radius: 50%;
+}
+.media-icons a:hover {
+    color: var(--neut-brown);
+}
+.fa:hover {
+    opacity: 0.7;
+}
+
+/* HORSE PAGE */
+/* horse grid */
+#horse-grid{
+    display: grid;
+    justify-content: space-around;
+    grid-template-columns: auto auto auto;
+    gap: 40px;
+    padding: 100px 50px;
+}
+#horse-grid > div{
+    text-align: center;
+}
+#horse-grid h2{
+    grid-column: 1/4;
+    width: 400px;
+    margin: auto;
+    text-align: center;
+    font-family: var(--heading);
+    font-size: 30px;
+    letter-spacing: 1px;
+    word-spacing: 5px;
+    padding: 10px 10px;
+    color: white;
+    border: 4px solid var(--musturd);
+    background-image: url(images/wood.jpg);
+    box-shadow: 10px 10px 8px black;
+}
+.friesians img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    padding: 30px;
+    margin: 20px;
+    box-shadow: 5px 5px 10px black;
+}
+.friesians h3{
+    padding-top: 20px;
+    font-size: 23px;
+}
+.friesians h3 a{
+    color: black;
+}
+.friesians h3 a:hover{
+    font-size: 26px;
+}
+.friesians p{
+    padding: 15px;
+}
+/* marketing section */
+.marketing{
+    text-align: center;
+    color: white;
+    background-image: url(images/horse-bg.jpg);
+    background-attachment: fixed;
+    background-size: cover; /* Cover ensures the image covers the entire container without stretching */
+    background-position: center; /* Center the image within the container */
+    background-repeat: no-repeat;
+    padding: 130px 100px;
+    border-top: 5px solid var(--musturd);
+    border-bottom: 5px solid var(--musturd);
+}
+.marketing h2{
+    font-size: 40px;
+    letter-spacing: 1.5px;
+    word-spacing: 3px;
+    padding-bottom: 40px;
+}
+.marketing p{
+    line-height: 2.5;
+}
+/* business offers section*/
+#bus-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+    padding: 100px 50px;
+}
+#bus-grid h2{
+    grid-column: 1/4;
+    width: 630px;
+    margin: auto;
+    text-align: center;
+    font-family: var(--heading);
+    font-size: 30px;
+    letter-spacing: 1px;
+    word-spacing: 5px;
+    padding: 10px 10px;
+    color: white;
+    border: 4px solid var(--musturd);
+    background-image: url(images/wood.jpg);
+    box-shadow: -10px 10px 8px black;
+}
+#bus-grid > div{
+    text-align: center;
+}
+/* Horse form */
+#appt-form{
+    padding: 70px;
+    background-image: url(images/wood.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+#appt-form h2{
+    font-size: 30px;
+    font-family: var(--heading);
+    text-align: center;
+    color: white;
+    letter-spacing: 1px;
+    word-spacing: 5px;
+    padding-bottom: 30px;
+}
+form{
+    width: 650px;
+    padding: 50px;
+    margin: 16px auto;
+    background-color: var(--brown);
+    border: 2px solid black;
+    border-radius: 4%;
+    box-shadow: -10px 10px 8px black;
+}
+input, label{
+    width: 100%;
+}
+label, legend{
+    margin: 0 0 4px 16px;
+    font-weight: bold;
+}
+input{
+    padding: 10px;
+    font-size: 1rem;
+    margin-bottom: 24px;
+    border-radius: 4px;
+}
+#datetime-local{
+    margin-bottom: 1px !important;
+}
+/* fieldset */
+fieldset{
+    margin-bottom: 20px;
+    border-radius: 4px;
+    border-color: var(--yellow-brown);
+}
+fieldset input[type="radio"] {
+    -webkit-appearance: none;
+    display: inline-block;
+    width: auto;
+    border-radius: 50%;
+    background-color: white;
+    border: 2px solid var(--musturd);
+    position: absolute;
+}
+fieldset .horse{
+    padding: 0 60px 0 20px;
+}
+fieldset .date{
+    display: flex;
+    flex-direction: column;
+    padding: 30px 0 10px 0;
+}
+fieldset .date label{
+    margin: 0 !important;
+}
+.f-content{
+    padding: 0 20px;
+}
+/* Styling for checked radio buttons */
+
+/* FOOTER */
+footer{
+    padding: 20px 50px;
+    background-color: black;
+}
+footer h5{
+    padding-bottom: 20px;
+}
+footer h5 a{
+    text-decoration: none;
+    color: var(--musturd);
+    font-family: var(--heading);
+    letter-spacing: 2px;
+    font-size: 45px;
+}
+footer p {
+    color: var(--musturd);
+}
+.logo p{
+    color: var(--cool-tan);
+}
+/* footer: footer-content section */
+.footer-content{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 50px;
+}
+.footer-content + p{
+    border-top: 1px solid var(--light-blue);
+    padding-top: 30px;
+}
+/* footer: footer-menu */
+.footer-menu{
+    display: flex;
+    gap: 30px;
+    padding-top: 30px;
+}
+.footer-menu p{
+    font-family: var(--heading);
+    text-transform: uppercase;
+    line-height: 2;
+    letter-spacing: 1.5px;
+}
+.footer-menu a{
+    color: var(--musturd);
+    text-decoration: none;
+}
+.footer-menu a:hover{
+    text-decoration: underline;
+}
+/* footer: follow-us */
+footer .follow-us{
+    display: flex;
+    flex-direction: column;
+}
+.follow-us .media-icons{
+    justify-content: flex-end;
+    padding-top: 20px;
+}
+/* copyright */
+footer > p{
+    text-align: center;
+}
