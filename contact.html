@@ -34,33 +34,35 @@
             </nav>
         </header>
         <!-- main -->
-         <main>
+        <main>
             <div class="contact-us">
-                <section class="contact-content">
-                    <h2>Contact Us</h2>
-                    <p>Please reach out to us with any questions or concerns.</p>
-                </section>
-                <!-- Form -->
-                 <form action="https://wp.zybooks.com/form-viewer.php" method="post">
-                    <!-- full name -->
-                    <label for="full-name">Full Name *</label>
-                    <input type="text" id="full-name" name="full-name" placeholder="John Kennedy" required>
-                    <!-- email -->
-                    <label for="email">Email *</label>
-                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
-                    <!-- comments -->
-                    <label for="comments">Comments *</label>
-                    <textarea id="comments" name="comments" placeholder="I have a question about..." required></textarea>
-                    <!-- submit -->
-                     <input type="submit" value="Send">
-                 </form>
-                </div>
-            <div class="contact-image">
                 <img src="images/horse_field.jpg" alt="black and brown horse walking away towards the field and trees in the sunlight.">
+
+                <section class="contact-content">
+                    <div class="contact-text">
+                        <h2>Contact Us</h2>
+                        <p>Please reach out to us with any questions or concerns.</p>
+                    </div>
+
+                    <!-- Form -->
+                    <form action="https://wp.zybooks.com/form-viewer.php" method="post" class="contact-form">
+                        <!-- full name -->
+                        <label for="full-name">Full Name *</label>
+                        <input type="text" id="full-name" name="full-name" placeholder="John Kennedy" required>
+                        <!-- email -->
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                        <!-- comments -->
+                        <label for="comments">Comments *</label>
+                        <textarea id="comments" name="comments" placeholder="I have a question about..." required></textarea>
+                        <!-- submit -->
+                        <input type="submit" value="Send" id="submit-button">
+                    </form>
+                </section>
             </div>
-         </main>
-         <!-- footer -->
-         <footer>
+        </main>
+        <!-- footer -->
+        <footer>
             <section class="footer-content">
                 <div class="logo">
                     <h5><a href="index.html">Frisean Horses</a></h5>

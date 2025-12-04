@@ -30,6 +30,7 @@ body{
 p{
     font-family: Sans-serif;
     font-size: 17px;
+    line-height: 1.8;
 }
 /* HEADER*/
 header{
@@ -59,14 +60,13 @@ nav ul{
     font-size: 18px;
     list-style-type: none;
     display: flex;
-    gap: 65px;
+    gap: 35px;
 }
 nav ul li{
     display: flex;
-    padding: 15px 40px;
+    padding: 10px 30px;
     background-color: var(--brown);
     border: 3px solid var(--yellow-brown);
-    border-radius: 50px;
 }
 nav ul li a{
     color: var(--white);
@@ -128,24 +128,28 @@ nav ul li a:hover{
 }
 /* Testimonials */
 #testimonials h2 {
-    font-size: 35px;
+    font-size: 45px;
     text-align: center;
     padding-top: 50px;
+}
+#testimonials h3 {
+    font-size: 25px;
+    padding: 20px 0px
 }
 .testimonials-grid {
     display: grid;
     justify-content: space-around;
     grid-template-columns: auto auto auto;
     text-align: center;
-    gap: 40px;
+    gap: 80px;
     padding: 50px 50px 100px 50px;
 }
 .test img {
     width: 100%;
-    height: auto;
+    height: 600px;
     object-fit: cover;
     padding: 30px;
-    margin: 20px;
+    border: 5px solid black;
 }
 /* MEDIA-ICONS */
 .media-icons {
@@ -268,6 +272,27 @@ nav ul li a:hover{
 #bus-grid > div{
     text-align: center;
 }
+/* APPOINTMENT PAGE */
+/* intro */
+.app-intro{
+    text-align: center;
+    color: #593825;
+    padding: 140px;
+    padding-top: 90px;
+}
+.app-intro h2{
+    font-size: 30px;
+    letter-spacing: 1.5px;
+    word-spacing: 3px;
+    padding-bottom: 40px;
+}
+.app-intro p{
+    line-height: 2.5;
+    color: black;
+}
+.app-intro .media-icons{
+    justify-content: center;
+}
 /* Horse form */
 #appt-form{
     padding: 70px;
@@ -285,7 +310,7 @@ nav ul li a:hover{
     word-spacing: 5px;
     padding-bottom: 30px;
 }
-form{
+.app-form{
     width: 650px;
     padding: 50px;
     margin: 16px auto;
@@ -301,7 +326,7 @@ label, legend{
     margin: 0 0 4px 16px;
     font-weight: bold;
 }
-input{
+input,textarea{
     padding: 10px;
     font-size: 1rem;
     margin-bottom: 24px;
@@ -309,6 +334,9 @@ input{
 }
 #datetime-local{
     margin-bottom: 1px !important;
+}
+#submit-button:hover{
+    background-color: var(--neut-brown);
 }
 /* fieldset */
 fieldset{
@@ -339,7 +367,105 @@ fieldset .date label{
 .f-content{
     padding: 0 20px;
 }
-/* Styling for checked radio buttons */
+
+/* ABOUT PAGE */
+/* intro */
+.about-intro{
+    text-align: center;
+    color: white;
+    padding: 140px;
+    padding-top: 90px;
+    background-image: url("images/poul-cariov-ZATLvaUiXKk-unsplash.jpg");
+    background-size: cover;      /* fills container */
+    background-position: center; /* centers image */
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.about-intro h2{
+    font-size: 30px;
+    letter-spacing: 1.5px;
+    word-spacing: 3px;
+    padding-bottom: 40px;
+}
+.about-intro p{
+    line-height: 2.5
+}
+/* grid container */
+#grid-container h2 {
+    font-size: 35px;
+    padding-bottom: 10px;
+}
+#grid-container h2:hover {
+    color: var(--musturd);
+}
+#grid-container img {
+    width: 600px;
+    height: 400px;
+    padding: 30px;
+    border: 5px solid black;
+}
+/* about grid 1 */
+.about-grid1 {
+    display: grid;
+    grid: auto auto;
+    padding: 50px;
+    gap: 100px;
+    align-items: center;
+}
+.about-grid1 .about-content{
+    grid-column: 2 / 3;
+}
+.about-content > p {
+    padding-bottom: 20px;
+}
+/* about grid 2 */
+.about-grid2 {
+    display: grid;
+    grid: auto auto;
+    padding: 100px 50px 50px 50px;
+    gap: 100px;
+    align-items: center;
+}
+.about-grid2 .about-content{
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+}
+.about-grid2 img{
+    grid-column: 2 / 3;
+}
+
+/* CONTACT US PAGE */
+.contact-us {
+    display: grid;
+    grid-template-columns: auto auto;
+}
+.contact-us img {
+    width: 800px;
+    height: 620px;
+}
+.contact-content{
+    background-image: url(images/wood.jpg);
+    align-content: center;
+}
+.contact-content h2{
+    font-size: 35px;
+}
+.contact-text{
+    text-align: center;
+    color: white;
+}
+.contact-form{
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    padding: 50px 100px;
+}
+.contact-form label{
+    color: var(--cool-tan);
+}
+#comments {
+    width: 100%;   /* makes it full width */
+    height: 150px; /* increase height */
+}
 
 /* FOOTER */
 footer{

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Dream Friesian Horses</title>
+        <meta name="author" content="Palee Vang">
+        <meta name="description" content="Practicing what I learned in GIT 215 so I do not forget how to code.">
+        <!-- favicon -->
+        <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+        <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+        <!-- Google fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+
+        <!-- link to stylesheet -->
+        <link rel="stylesheet" href="styles.css">
+
+        <!-- link to icon library -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    </head>
+    <body>
+        <!-- header -->
+        <header>
+            <h1 class="web-title"><a href="index.html">Dream Friesian Horses</a></h1>
+            <nav>
+                <ul>
+                    <li><a href="horses.html">Horses</a></li>
+                    <li><a href="appointment.html">Appointment</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <!-- main -->
+        <main>
+            <!-- Intro -->
+            <section class="app-intro">
+                <h2>Find Your Dream Friesian Partner</h2>
+                <div class="media-icons">
+                    <a href="#" class="fa fa-facebook"></a>
+                    <a href="#" class="fa fa-instagram"></a>
+                    <a href="#" class="fa fa-youtube"></a>
+                </div>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galls.</p>
+            </section>
+            <!-- appointment form -->
+            <section id="appt-form">
+                <div><h2>MAKE AN APPOINTMENT!</h2></div>
+                <form action="https://wp.zybooks.com/form-viewer.php" method="POST" class="app-form">
+                    <!-- client's name -->
+                    <label for="full-name">Full Name *</label>
+                    <input type="text" name="full-name" id="full-name" placeholder="John Kennedy" required>
+                    <!-- Email -->
+                    <label for="email">Email *</label>
+                    <input type="email" name="email" id="email" placeholder="example@email.com" required>
+                    <!-- Phone -->
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" name="phone" id="phone" placeholder="(###) ###-####" required>
+                    <!-- Fieldset: Horse name -->
+                    <fieldset>
+                        <legend>Horse Interested In</legend>
+                        
+                        <div class="f-content">
+                            <input type="radio" name="horse" value="abyss" id="abyss" checked>
+                            <label class="horse" for="abyss">Abyss</label>
+
+                            <input type="radio" name="horse" value="midnight" id="midnight">
+                            <label class="horse" for="midnight">Midnight</label>
+
+                            <input type="radio" name="horse" value="charming" id="charming">
+                            <label class="horse" for="charming">Charming</label>
+
+                            <!-- date -->
+                            <div class="date">
+                                <label for="datetime-local">Select Date & Time</label>
+                                <input type="datetime-local" id="datetime-local" name="datetime-local">
+                            </div>
+                        </div>
+                    </fieldset>
+                    <!-- Submit -->
+                    <input type="submit" value="Submit" id="submit-button">
+                </form>
+            </section>
+        </main>
+        <!-- footer -->
+        <footer>
+            <section class="footer-content">
+                <div class="logo">
+                    <h5><a href="index.html">Frisean Horses</a></h5>
+                    <p>Tag Line: Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                </div>
+                <div class="footer-menu">
+                    <p><a href="horses.html">Horses</a></p>
+                    <p><a href="appointment.html">Appointment</a></p>
+                    <p><a href="about.html">About</a></p>
+                    <p><a href="contact.html">Contact</a></p>
+                </div>
+                <div class="follow-us">
+                    <div class="media-icons">
+                        <a href="#" class="fa fa-facebook"></a>
+                        <a href="#" class="fa fa-instagram"></a>
+                        <a href="#" class="fa fa-youtube"></a>
+                    </div>
+                </div>
+            </section>
+            <p>Copyright &copy; 2025 &#x7c; This site is for educational purposes only</p>
+        </footer>
+    </body>
+</html>
